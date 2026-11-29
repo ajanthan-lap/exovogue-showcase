@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://exovogue-showcase.pages.dev/sitemap.xml
